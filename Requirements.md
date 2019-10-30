@@ -34,7 +34,7 @@ $ ./Anaconda3-2019.03-Linux-x86_64.sh
 
 * Anaconda tested version: 2019.03-Linux-x86_64
 
-## Nvm and NodeJS
+## Nvm and Node.js
 
 ```bash
 $ curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.8/install.sh | bash
@@ -43,7 +43,7 @@ $ nvm install 11.15.0
 $ npm audit fix
 ```
 
-* Nodejs tested version: 11.15.0
+* Node.js tested version: 11.15.0
 
 ## Java
 
