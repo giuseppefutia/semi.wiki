@@ -1,6 +1,13 @@
-To set up SeMi in a new Linux (Ubuntu 18.04) machine you have to ensure that the following components are correctly installed.
+To set up SeMi in a new Linux (Ubuntu 18.04) machine you have to ensure that the specific version of the following components is correctly installed.
 
-The first step is to update the system:
+* Git (2.11.0)
+* Anaconda (2019.03-Linux-x86_64)
+* Node.js (11.15.0 - This version is strictly required to install some dependencies)
+* Java (OpenJDK 1.8.0_232)
+* Maven (3.3.9)
+* Elasticsearch (7.4.1)
+
+To install such components you can run the follow instructions available below.
 
 ```bash
 $ sudo apt update
@@ -19,8 +26,6 @@ Considering the dimension of the submodule repositories, you need to run the fol
 $ git config --global http.postBuffer 524288000
 ```
 
-* Git tested version: 2.11.0
-
 ## Python
 
 The Python component should be installed using [Anaconda](https://www.anaconda.com/distribution/):
@@ -31,8 +36,6 @@ $ sha256sum Anaconda3-2019.03-Linux-x86_64.sh
 $ ./Anaconda3-2019.03-Linux-x86_64.sh
 ```
 
-* Anaconda tested version: 2019.03-Linux-x86_64
-
 ## Nvm and Node.js
 
 ```bash
@@ -42,23 +45,17 @@ $ nvm install 11.15.0
 $ npm audit fix
 ```
 
-* Node.js tested version: 11.15.0 (this version is strictly required to install some dependencies)
-
 ## Java
 
 ```bash
 $ sudo apt install default-jdk
 ```
 
-* Tested version of Java: OpenJDK 1.8.0_232
-
 In your Java environment, you also need to install [Maven](https://maven.apache.org/) as follows:
 
 ```bash
 $ sudo apt install maven
 ```
-
-* Tested version of Maven: 3.3.9
 
 ## Elasticsearch
 
