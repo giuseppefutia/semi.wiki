@@ -4,6 +4,7 @@ The first step is to update the system:
 
 ```bash
 $ sudo apt update
+$ sudo apt-get install build-essential
 ```
 
 ## Git
