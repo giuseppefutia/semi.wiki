@@ -19,13 +19,13 @@ $ sudo apt-get install build-essential
 ```bash
 $ sudo apt install git
 ```
+/**
+Considering the dimension of the submodule repositories, you need to run the following command:
 
-#Considering the dimension of the submodule repositories, you need to run the following command:
-#
-#```bash
-#$ git config --global http.postBuffer 524288000
-#```
-
+```bash
+$ git config --global http.postBuffer 524288000
+```
+**/
 ## Python
 
 The Python component should be installed using [Anaconda](https://www.anaconda.com/distribution/):
