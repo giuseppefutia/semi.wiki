@@ -42,7 +42,7 @@ $ nvm install 11.15.0
 $ npm audit fix
 ```
 
-* Node.js tested version: 11.15.0
+* Node.js tested version: 11.15.0 (this version is strictly required to install some dependencies)
 
 ## Java
 
@@ -59,3 +59,14 @@ $ sudo apt install maven
 ```
 
 * Tested version of Maven: 3.3.9
+
+## Elasticsearch
+
+```bash
+$ sudo apt-get install apt-transport-https
+$ wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+$ sudo add add-apt-repository "deb https://artifacts.elastic.co/packages/7.x/apt stable main"
+$ sudo apt-get update
+$ sudo apt-get install elasticsearch
+$ sudo systemctl start elasticsearch.service
+```
