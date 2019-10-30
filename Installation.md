@@ -23,7 +23,7 @@ To install all necessary packages, you can run:
 $ pip install -r requirements.txt
 ```
 
-## JARQL Component
+## JARQL component
 In order to use JARQL you need to create the JARQL jar file with the following command and move it in the root directory:
 
 ```bash
