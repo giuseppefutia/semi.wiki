@@ -7,7 +7,7 @@ To set up SeMi in a new Linux (Ubuntu 18.04) machine you have to ensure that the
 * Maven (3.3.9)
 * Elasticsearch (7.4.1)
 
-To install such components you can run the follow instructions available below.
+To install such components you can follow instructions available below.
 
 ```bash
 $ sudo apt update
