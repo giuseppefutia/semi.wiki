@@ -1,6 +1,6 @@
 In this section we explain how to install SeMi and its external libraries.
 
-### Node.js component
+## Node.js component
 
 To install the Node.js component, you can run the following script from the root folder:
 
@@ -8,7 +8,7 @@ To install the Node.js component, you can run the following script from the root
 $ npm install
 ```
 
-### Python component
+## Python component
 
 To install the Python component, you can run the following script to create and activate a conda virtual environment and install pip:
 
