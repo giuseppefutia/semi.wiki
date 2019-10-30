@@ -26,7 +26,7 @@ $ git config --global http.postBuffer 524288000
 The Python component should be installed using [Anaconda](https://www.anaconda.com/distribution/):
 
 ```bash
-$ curl -O https://repo.anaconda.com/archive/Anaconda3-2019.03-Linux-x86_64.sh
+$ wgethttps://repo.anaconda.com/archive/Anaconda3-2019.03-Linux-x86_64.sh
 $ sha256sum Anaconda3-2019.03-Linux-x86_64.sh
 $ ./Anaconda3-2019.03-Linux-x86_64.sh
 ```
