@@ -11,7 +11,6 @@ $ sudo apt-get install build-essential
 
 ```bash
 $ sudo apt install git
-$ git --version
 ```
 
 Considering the dimension of the submodule repositories, you need to run the following command:
