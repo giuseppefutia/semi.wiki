@@ -20,11 +20,15 @@ $ sudo apt-get install build-essential
 $ sudo apt install git
 ```
 
+<!--
+
 Considering the dimension of the submodule repositories, you need to run the following command:
 
 ```bash
 $ git config --global http.postBuffer 524288000
 ```
+
+-->
 
 ## Python
 
