@@ -25,6 +25,6 @@ For each scenario (museum-crm and museum-edm) such scripts create 3 different ca
 
 The conversion in the JARQL format is a necessary step to perform the evaluation.
 
-During this process an automatic-generated version of semantic types is produced `semantic_types/auto`.
+During this process an automatic-generated version of semantic types is produced in the `semantic_types/auto` folder.
 
 The adjusted version of semantic types is available in the `semantic_types/manual` folder.
