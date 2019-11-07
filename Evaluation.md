@@ -9,6 +9,8 @@ The experiment based on Taheriyan2016 research work is conducted using the follo
 
 For the data preparation, you can run commands available below.
 
+### Ground Truth
+
 To prepare the ground truth from the original data of Taheriyan:
 
 ```
@@ -22,3 +24,7 @@ For each scenario (museum-crm and museum-edm) such scripts create 3 different ca
 * `semantic_models_gt/jarql_format`: original semantic models converted in JARQL format.
 
 The conversion in the JARQL format is a necessary step to perform the evaluation.
+
+During this process an automatic-generated version of semantic types is produced `semantic_types/auto`.
+
+The adjusted version of semantic types is available in the `semantic_types/manual` folder.
