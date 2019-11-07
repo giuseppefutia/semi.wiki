@@ -3,7 +3,7 @@
 The experiment based on Taheriyan2016 research work is conducted using the following material:
 * Original paper: http://usc-isi-i2.github.io/papers/taheriyan16-iswc.pdf
 * Original data: https://github.com/giuseppefutia/iswc-2016
-* Original source code: https://github.com/usc-isi-i2/Web-Karma/tree/master/karma research/src/main/java/edu/isi/karma/research/modeling
+* Original source code: https://github.com/usc-isi-i2/Web-Karma/tree/master/karma-research/src/main/java/edu/isi/karma/research/modeling
 
 For the data preparation, you can run commands available below.
 
