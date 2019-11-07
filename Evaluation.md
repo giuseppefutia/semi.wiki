@@ -7,7 +7,7 @@ The experiment based on Taheriyan2016 research work is conducted using the follo
 
 For the data preparation, you can run commands available below.
 
-To prepare the ground truth from the original data of Taheriyan
+To prepare the ground truth from the original data of Taheriyan:
 
 ```
 node preparation/taheriyan2016/graph_gt.js museum-crm
