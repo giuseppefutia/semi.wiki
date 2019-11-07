@@ -14,8 +14,8 @@ For the data preparation, you can run commands available below.
 To prepare the ground truth from the original data of Taheriyan:
 
 ```bash
-$ node preparation/taheriyan2016/graph_gt.js museum-crm
-$ node preparation/taheriyan2016/graph_gt.js museum-edm
+$ node preparation/taheriyan2016/semantic_modeling_gt.js museum-crm
+$ node preparation/taheriyan2016/semantic_modeling_gt.js museum-edm
 ```
 
 For each scenario (museum-crm and museum-edm) such scripts create 3 different categories of semantic models:
