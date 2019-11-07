@@ -44,7 +44,7 @@ $ node preparation/taheriyan2016/sources_semi.js museum-edm
 
 TODO: AUTO VS MANUAL
 
-The effective generation can be manually performed as in the following example:
+The effective generation can be manually performed as in the following example (to understand the meaning of each command you can read: https://github.com/giuseppefutia/semi/blob/master/README.md):
 
 ```bash
 $ node run/graph.js data/taheriyan2016/museum-crm/semantic_types/manual/s01-cb_st.json data/taheriyan2016/museum-crm/ontology/ontology.ttl rdfs:domain rdfs:range owl:Class data/taheriyan2016/museum-crm/semantic_models/s01-cb
