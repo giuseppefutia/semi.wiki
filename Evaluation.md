@@ -55,3 +55,5 @@ $ node run/jarql.js data/taheriyan2016/museum-crm/semantic_types/manual/s01-cb_s
 
 $ ./jarql data/taheriyan2016/museum-crm/sources/json/s01-cb.json data/taheriyan2016/museum-crm/semantic_models/s01-cb.query > data/taheriyan2016/museum-crm/output/s01-cb.ttl
 ```
+
+### Comparison
