@@ -9,13 +9,13 @@ The experiment based on Taheriyan2016 research work is conducted using the follo
 
 For the data preparation, you can run commands available below.
 
-### Ground Truth
+### Ground Truth Data
 
 To prepare the ground truth from the original data of Taheriyan:
 
-```
-node preparation/taheriyan2016/graph_gt.js museum-crm
-node preparation/taheriyan2016/graph_gt.js museum-edm
+```bash
+$ node preparation/taheriyan2016/graph_gt.js museum-crm
+$ node preparation/taheriyan2016/graph_gt.js museum-edm
 ```
 
 For each scenario (museum-crm and museum-edm) such scripts create 3 different categories of semantic models:
@@ -28,3 +28,30 @@ The conversion in the JARQL format is a necessary step to perform the evaluation
 During this process an automatic-generated version of semantic types is produced in the `semantic_types/auto` folder.
 
 The manual-revised version of semantic types is available in the `semantic_types/manual` folder.
+
+### SeMi Data
+To compare the performance of SeMi against the Taheriyan approach, we need to generate semantic models with SeMi from Taheriyan input sources, that are available in the following folders:
+
+* `data/taheriyan2016/museum-crm/sources/original`
+* `data/taheriyan2016/museum-edm/sources/original`
+
+The semantic model generation requires the conversion of original data (CSV,XML,JSON) in JSON format. Such conversion is performed with the following commands:
+
+```bash
+$ node preparation/taheriyan2016/sources_semi.js museum-crm
+$ node preparation/taheriyan2016/sources_semi.js museum-edm
+```
+
+TODO: AUTO VS MANUAL
+
+The effective generation can be manually performed as in the following example:
+
+```bash
+$ node run/graph.js data/taheriyan2016/museum-crm/semantic_types/manual/s01-cb_st.json data/taheriyan2016/museum-crm/ontology/ontology.ttl rdfs:domain rdfs:range owl:Class data/taheriyan2016/museum-crm/semantic_models/s01-cb
+
+$ node run/steiner_tree.js data/taheriyan2016/museum-crm/semantic_types/manual/s01-cb_st.json data/taheriyan2016/museum-crm/semantic_models/s01-cb_graph.json data/taheriyan2016/museum-crm/semantic_models/s01-cb
+
+$ node run/jarql.js data/taheriyan2016/museum-crm/semantic_types/manual/s01-cb_st.json data/taheriyan2016/museum-crm/semantic_models/s01-cb_steiner.json data/pc/ontology/classes.json data/taheriyan2016/museum-crm/semantic_models/s01-cb
+
+$ ./jarql data/taheriyan2016/museum-crm/sources/json/s01-cb.json data/taheriyan2016/museum-crm/semantic_models/s01-cb.query > data/taheriyan2016/museum-crm/output/s01-cb.ttl
+```
