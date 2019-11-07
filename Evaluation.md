@@ -27,4 +27,4 @@ The conversion in the JARQL format is a necessary step to perform the evaluation
 
 During this process an automatic-generated version of semantic types is produced in the `semantic_types/auto` folder.
 
-The adjusted version of semantic types is available in the `semantic_types/manual` folder.
+The manual-revised version of semantic types is available in the `semantic_types/manual` folder.
