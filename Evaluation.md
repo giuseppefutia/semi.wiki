@@ -5,6 +5,8 @@ The experiment based on Taheriyan2016 research work is conducted using the follo
 * Original data: https://github.com/giuseppefutia/iswc-2016
 * Original source code: https://github.com/usc-isi-i2/Web-Karma/tree/master/karma-research/src/main/java/edu/isi/karma/research/modeling
 
+## Data Preparation
+
 For the data preparation, you can run commands available below.
 
 To prepare the ground truth from the original data of Taheriyan:
