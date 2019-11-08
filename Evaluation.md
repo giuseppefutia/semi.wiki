@@ -19,9 +19,9 @@ $ node preparation/taheriyan2016/semantic_modeling_gt.js museum-edm
 ```
 
 For each scenario (museum-crm and museum-edm) such scripts create 3 different categories of semantic models:
-* `semantic_models_gt/json_format`: original semantic models from Taheriyan data.
-* `semantic_models_gt/graph_format`: original semantic models converted in graph format.
-* `semantic_models_gt/jarql_format`: original semantic models converted in JARQL format.
+* `semantic_models_gt/json`: original semantic models from Taheriyan data.
+* `semantic_models_gt/graph`: original semantic models converted in graph format.
+* `semantic_models_gt/jarql`: original semantic models converted in JARQL format.
 
 The conversion in the JARQL format is a necessary step to perform the evaluation.
 
