@@ -32,6 +32,8 @@ During this process an automatic-generated version of semantic types is produced
 The manual-revised version of semantic types is available in the `semantic_types/manual` folder.
 
 ### SeMi Data
+
+#### Data Cleaning
 To compare the performance of SeMi against the Taheriyan approach, we need to generate semantic models with SeMi from Taheriyan input sources, that are available in the following folders:
 
 * `data/taheriyan2016/museum-crm/sources/original`
