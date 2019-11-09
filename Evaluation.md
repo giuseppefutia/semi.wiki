@@ -7,7 +7,7 @@ The experiment based on Taheriyan2016 research work is conducted starting from t
 
 ## Data Preparation
 
-ATTENTION: this step has been already performed, so all data is available in the repository.
+**ATTENTION**: _this step has been already performed, so all data is available in the repository._
 
 For the data preparation, you can run commands available below.
 
