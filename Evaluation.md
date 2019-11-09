@@ -40,8 +40,8 @@ To compare the performance of SeMi against the Taheriyan approach, we need to ge
 The semantic model generation requires the conversion of original data (CSV, XML, JSON) in JSON format. Such conversion is performed with the following commands:
 
 ```bash
-$ node preparation/taheriyan2016/sources_semi.js museum-crm
-$ node preparation/taheriyan2016/sources_semi.js museum-edm
+$ node preparation/taheriyan2016/json_generation.js museum-crm
+$ node preparation/taheriyan2016/json_generation.js museum-edm
 ```
 
 TODO: AUTO VS MANUAL
