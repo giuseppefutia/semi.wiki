@@ -29,7 +29,7 @@ The conversion in the JARQL format is a necessary step to perform the evaluation
 
 During this process an automatic-generated version of semantic types is produced in the `semantic_types/auto` folder.
 
-The manual-revised version of semantic types is available in the `semantic_types/manual` folder.
+The manual-revised version of semantic types is available in the `semantic_types/updated` folder.
 
 ### SeMi Data
 
@@ -51,9 +51,9 @@ TODO: AUTO VS MANUAL
 The effective generation can be manually performed as in the following example (to understand the meaning of each command you can read: https://github.com/giuseppefutia/semi/blob/master/README.md):
 
 ```bash
-$ node run/graph.js data/taheriyan2016/museum-crm/semantic_types/manual/s01-cb_st.json data/taheriyan2016/museum-crm/ontology/ontology.ttl rdfs:domain rdfs:range owl:Class data/taheriyan2016/museum-crm/semantic_models/s01-cb
-$ node run/steiner_tree.js data/taheriyan2016/museum-crm/semantic_types/manual/s01-cb_st.json data/taheriyan2016/museum-crm/semantic_models/s01-cb_graph.json data/taheriyan2016/museum-crm/semantic_models/s01-cb
-$ node run/jarql.js data/taheriyan2016/museum-crm/semantic_types/manual/s01-cb_st.json data/taheriyan2016/museum-crm/semantic_models/s01-cb_steiner.json data/pc/ontology/classes.json data/taheriyan2016/museum-crm/semantic_models/s01-cb
+$ node run/graph.js data/taheriyan2016/museum-crm/semantic_types/updated/s01-cb_st.json data/taheriyan2016/museum-crm/ontology/ontology.ttl rdfs:domain rdfs:range owl:Class data/taheriyan2016/museum-crm/semantic_models/s01-cb
+$ node run/steiner_tree.js data/taheriyan2016/museum-crm/semantic_types/updated/s01-cb_st.json data/taheriyan2016/museum-crm/semantic_models/s01-cb_graph.json data/taheriyan2016/museum-crm/semantic_models/s01-cb
+$ node run/jarql.js data/taheriyan2016/museum-crm/semantic_types/updated/s01-cb_st.json data/taheriyan2016/museum-crm/semantic_models/s01-cb_steiner.json data/pc/ontology/classes.json data/taheriyan2016/museum-crm/semantic_models/s01-cb
 $ ./jarql data/taheriyan2016/museum-crm/sources/json/s01-cb.json data/taheriyan2016/museum-crm/semantic_models/s01-cb.query > data/taheriyan2016/museum-crm/output/s01-cb.ttl
 ```
 
