@@ -22,7 +22,8 @@ $ node preparation/taheriyan2016/semantic_typing_gt.js museum-edm
 
 The output of this process is stored in the `semantic_types/auto` folder.
 
-
+### Manual Semantic Types
+The automatic-generated semantic types must be modified by hand. Taheriyan data, in fact, include metadata that can be adopted by the Karma parser to compute advanced operations, for instance the URI generation. Conversely, SeMi adopts a different representation of the data to compute this type of operation, without adding new attributes (or column nodes).
 
 ```bash
 $ node preparation/taheriyan2016/semantic_modeling_gt.js museum-crm
