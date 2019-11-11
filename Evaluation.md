@@ -11,14 +11,18 @@ The experiment based on Taheriyan2016 research work is conducted starting from t
 
 For the data preparation, you can run commands available below.
 
-### Ground Truth Data
+### Automatic Semantic Types
 
-Ground truth from the original data of Taheriyan can be exploited to create an initial (automatic) version of semantic types. To create such semantic types, you can run:
+Ground truth from the original data of Taheriyan can be exploited to create an initial (automatic) version of **semantic types**. To create such semantic types, you can run:
 
 ```bash
 $ node preparation/taheriyan2016/semantic_typing_gt.js museum-crm
 $ node preparation/taheriyan2016/semantic_typing_gt.js museum-edm
 ```
+
+The output of this process is stored in the `semantic_types/auto` folder.
+
+
 
 ```bash
 $ node preparation/taheriyan2016/semantic_modeling_gt.js museum-crm
@@ -31,8 +35,6 @@ For each scenario (museum-crm and museum-edm) such scripts create 3 different ca
 * `semantic_models_gt/jarql`: original semantic models converted in JARQL format.
 
 The conversion in the JARQL format is a necessary step to perform the evaluation.
-
-During this process an automatic-generated version of semantic types is produced in the `semantic_types/auto` folder.
 
 The manual-revised version of semantic types is available in the `semantic_types/updated` folder.
 
