@@ -22,6 +22,14 @@ $ node preparation/taheriyan2016/semantic_typing_gt.js museum-edm
 
 The output of this process is stored in the `semantic_types/auto` folder.
 
+### Source Generation in JSON format
+Currently, SeMi is able to process only JSON files, because it adopts the JARQL engine for the searialization of the semantic model. For such reason, CSV and XML files included in Taheriyan data need to be converted in JSON format. To perform this operation you can run:
+
+```bash
+$ node preparation/taheriyan2016/source_json_generation.js museum-crm
+$ node preparation/taheriyan2016/source_json_generation.js museum-edm
+```
+
 ### Manual Semantic Types
 The automatic-generated semantic types must be modified by hand. Taheriyan data, in fact, include metadata that can be adopted by the Karma parser to compute advanced operations, for instance the URI generation. Conversely, SeMi adopts a different representation of the data to compute this type of operation, without adding new attributes (or column nodes).
 
