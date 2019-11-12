@@ -11,24 +11,41 @@ The experiment based on Taheriyan2016 research work is conducted starting from t
 
 For the data preparation, you can follow instructions available below.
 
-### Automatic Semantic Types
-
-Ground truth from the original data of Taheriyan can be exploited to automatically create an initial version of **semantic types**. To create such semantic types, you can run:
-
-```bash
-$ node preparation/taheriyan2016/semantic_typing_gt.js task_one
-$ node preparation/taheriyan2016/semantic_typing_gt.js museum-edm
-```
-
-The output of this process is stored in the `semantic_types/auto` folder.
-
 ### Source Generation in JSON format
 Currently, SeMi is able to process only JSON files, because it adopts the JARQL engine for the searialization of the semantic model. For such reason, CSV and XML files included in Taheriyan data need to be converted in JSON format. To perform this operation you can run:
 
 ```bash
 $ node preparation/taheriyan2016/source_json_generation.js task_one
-$ node preparation/taheriyan2016/source_json_generation.js museum-edm
 ```
+
+### Automatic Semantic Types
+Ground truth from the original data of Taheriyan can be exploited to automatically create an initial version of **semantic types**. To create such semantic types, you can run:
+
+```bash
+$ node preparation/taheriyan2016/semantic_typing_gt.js task_one
+```
+
+The output of this process is stored in the `semantic_types/auto` folder.
+
+### Source Cleaning and Enriching
+The semantic type extraction from ground truth data shows that some attributes or _columnNodes_, as defined by Taheriyan, are added to the semantic types to trigger some specific parsing operation. 
+
+For instance, if an attribute of the source is called "artist" and we want to generate a URI from this field, a new node called "artistURI" is added among the semantic type nodes. As consequence, to maintain the coherence between semantic types and source attributes, we need to enrich the source data with an attribute corresponding to the "artistURI" semantic type
+
+Other issues are related to the conversion step in JSON format. In particular, in case of the conversion from XML files, redundant fields are added in the JSON file.
+
+To address these issues, we perform some changes (by hand and by scripting) in order to prepare and clean data for SeMi ingestion and processing. To run the script, you can execute:
+
+```bash
+$ node preparation/taheriyan2016/source_cleaning.js task_one
+```
+
+
+   
+
+
+
+
 
 ### Manual Semantic Types
 The automatic-generated semantic types must be modified by hand. Taheriyan data, in fact, include metadata that can be adopted by the Karma parser to compute advanced operations, for instance the URI generation. Conversely, SeMi adopts a different representation of the data to compute this type of operation, without adding new attributes (or column nodes).
