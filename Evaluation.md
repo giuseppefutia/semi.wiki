@@ -13,7 +13,7 @@ For the data preparation, you can run commands available below.
 
 ### Automatic Semantic Types
 
-Ground truth from the original data of Taheriyan can be exploited to create an initial (automatic) version of **semantic types**. To create such semantic types, you can run:
+Ground truth from the original data of Taheriyan can be exploited to automatically create an initial version of **semantic types**. To create such semantic types, you can run:
 
 ```bash
 $ node preparation/taheriyan2016/semantic_typing_gt.js task_one
