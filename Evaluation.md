@@ -53,7 +53,7 @@ To use of semantic types refined by hand is a necessary step for the correct bin
 To serialize the ground truth semantic models in the SeMi format, you can run the following command:
 
 ```bash
-$ node preparation/taheriyan2016/semantic_modeling_semi.js task_one
+$ node preparation/taheriyan2016/semantic_modeling_gt.js task_one
 ```
 
 QUELLO CHE SEGUE E' DA RIMAPPARE POI SULLE SEZIONI PRECEDENTI.
