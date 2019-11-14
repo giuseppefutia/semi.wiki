@@ -48,7 +48,7 @@ After the refinement of semantic types, it is possible to serialize the ground t
 
 This step has a twofold contribution: (i) enabling the comparison of the semantic models created automatically by SeMi against the ground truth semantic models; (ii) creating the KGs to train and validate the deep learning model adopted for the link prediction.
 
-To use of semantic types refined by hand is a necessary step for the correct binding of the JARQL variables to the data attributes. It is an irrelevant aspect to enable the comparison of semantic models, but it is crucial to generate KGs.  
+The use of semantic types refined by hand is a necessary step for the correct binding of the JARQL variables to the data attributes. It is an irrelevant aspect to enable the comparison of semantic models, but it is crucial to generate KGs.  
 
 To serialize the ground truth semantic models in the SeMi format, you can run the following command:
 
