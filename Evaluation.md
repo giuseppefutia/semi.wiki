@@ -28,7 +28,7 @@ $ node preparation/taheriyan2016/semantic_typing_gt.js task_one
 The output of this process is stored in the `semantic_types/auto` folder.
 
 ### Source Cleaning and Enriching
-The semantic type extraction from ground truth data shows that some attributes or _columnNodes_, as defined by Taheriyan, are added to the semantic types to trigger some specific parsing operation. 
+The semantic type extraction from ground truth data shows that some attributes or _columnNodes_, as defined by Taheriyan, are added to the semantic types to trigger some specific parsing operations. 
 
 For instance, if an attribute of the source is called "artist" and we want to generate a URI from this field, a new node called "artistURI" is added among the semantic type nodes. As consequence, to maintain the coherence between semantic types and source attributes, we need to enrich the source data with an attribute corresponding to the "artistURI" semantic type.
 
