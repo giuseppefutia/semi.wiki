@@ -40,14 +40,24 @@ To address these issues, we perform some changes (by hand and by scripting) in o
 $ node preparation/taheriyan2016/source_cleaning.js task_one
 ```
 
-
-   
-
-
-
-
-
 ### Manual Semantic Types
+TODO
+
+### Ground Truth Semantic Models in SeMi Format and RDF Generation
+After the refinement of semantic types, it is possible to serialize the ground truth semantic models in the SeMi format (JARQL) and, from these models, generate the RDF files.
+
+This step has a twofold contribution: (i) enabling the comparison of the semantic models created automatically by SeMi against the ground truth semantic models; (ii) creating the KGs to train and validate the deep learning model adopted for the link prediction.
+
+To use of semantic types refined by hand is a necessary step for the correct binding of the JARQL variables to the data attributes. It is an irrelevant aspect to enable the comparison of semantic models, but it is crucial to generate KGs.  
+
+To serialize the ground truth semantic models in the SeMi format, you can run the following command:
+
+```bash
+$ node preparation/taheriyan2016/semantic_modeling_semi.js task_one
+```
+
+QUELLO CHE SEGUE E' DA RIMAPPARE POI SULLE SEZIONI PRECEDENTI.
+
 The automatic-generated semantic types must be modified by hand. Taheriyan data, in fact, include metadata that can be adopted by the Karma parser to compute advanced operations, for instance the URI generation. Conversely, SeMi adopts a different representation of the data to compute this type of operation, without adding new attributes (or column nodes).
 
 ```bash
@@ -90,4 +100,4 @@ $ node run/jarql.js data/taheriyan2016/task_one/semantic_types/updated/s01-cb_st
 $ ./jarql data/taheriyan2016/task_one/sources/json/s01-cb.json data/taheriyan2016/task_one/semantic_models/s01-cb.query > data/taheriyan2016/task_one/output/s01-cb.ttl
 ```
 
-### Evaluation Performance
+## Evaluation Performance
