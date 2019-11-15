@@ -12,7 +12,7 @@ The experiment based on Taheriyan2016 research work is conducted starting from t
 For the data preparation, you can follow instructions available below.
 
 ### Source Generation in JSON format
-Currently, SeMi is able to process only JSON files, because it adopts the JARQL engine for the searialization of the semantic model. For such reason, CSV and XML files included in Taheriyan data need to be converted in JSON format. To perform this operation you can run:
+Currently, SeMi is able to process only JSON files, because it adopts the JARQL engine for the serialization of the semantic model. For such reason, CSV and XML files included in Taheriyan data need to be converted in JSON format. To perform this operation you can run:
 
 ```bash
 $ node preparation/taheriyan2016/source_json_generation.js task_one
@@ -48,7 +48,9 @@ TODO
 ### Ground Truth Semantic Models in SeMi Format and RDF Generation
 After the refinement of semantic types, it is possible to serialize the ground truth semantic models in the SeMi format (JARQL) and, from these models, generate the RDF files.
 
-This step has a twofold contribution: (i) enabling the comparison of the semantic models created automatically by SeMi against the ground truth semantic models; (ii) creating the KGs to train and validate the deep learning model adopted for the link prediction.
+This step has a twofold contribution:
+1. enabling the comparison of the semantic models created automatically by SeMi against the ground truth semantic models; 
+2. creating the KGs to train and validate the deep learning model adopted for the link prediction.
 
 The use of semantic types refined by hand is a necessary step for the correct binding of the JARQL variables to the data attributes. It is an irrelevant aspect to enable the comparison of semantic models, but it is crucial to generate KGs.  
 
