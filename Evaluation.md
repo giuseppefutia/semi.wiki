@@ -18,6 +18,8 @@ Currently, SeMi is able to process only JSON files, because it adopts the JARQL 
 $ node preparation/taheriyan2016/source_json_generation.js task_one
 ```
 
+RIPORTA QUELLO CHE VIENE GENERATO IN OUTPUT.
+
 ### Automatic Semantic Types
 Ground truth from the original data of Taheriyan can be exploited to automatically create an initial version of **semantic types**. To create such semantic types, you can run:
 
