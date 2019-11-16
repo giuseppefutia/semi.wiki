@@ -7,7 +7,7 @@ The experiment based on Taheriyan2016 research work is conducted starting from t
 
 ## Data Preparation
 
-**ATTENTION**: _this step has been already performed, so all data is available in the repository._
+**WARNING**: _this step has been already performed, so all data is available in the repository._
 
 For the data preparation, you can follow instructions available below.
 
@@ -18,7 +18,7 @@ Currently, SeMi is able to process only JSON files, because it adopts the JARQL 
 $ node preparation/taheriyan2016/source_json_generation.js task_one
 ```
 
-RIPORTA QUELLO CHE VIENE GENERATO IN OUTPUT.
+The output of this step is stored in the `sources/origina_json` folder.
 
 ### Automatic Semantic Types
 Ground truth from the original data of Taheriyan can be exploited to automatically create an initial version of **semantic types**. To create such semantic types, you can run:
@@ -27,7 +27,7 @@ Ground truth from the original data of Taheriyan can be exploited to automatical
 $ node preparation/taheriyan2016/semantic_typing_gt.js task_one
 ```
 
-The output of this process is stored in the `semantic_types/auto` folder.
+The output of this step is stored in the `semantic_types/auto` folder.
 
 ### Source Cleaning and Enriching
 The semantic type extraction from ground truth data shows that some attributes or _columnNodes_, as defined by Taheriyan, are added to the semantic types to trigger some specific parsing operations. 
@@ -41,6 +41,8 @@ To address these issues, we perform some changes (by hand and by scripting) in o
 ```bash
 $ node preparation/taheriyan2016/source_cleaning.js task_one
 ```
+
+The output of this step is stored in the `sources/update_json` folder.
 
 ### Manual Semantic Types
 TODO
@@ -59,6 +61,8 @@ To serialize the ground truth semantic models in the SeMi format, you can run th
 ```bash
 $ node preparation/taheriyan2016/semantic_modeling_gt.js task_one
 ```
+
+The JARQL version of the ground truth semantic models are available in the `semantic_models_gt/jarql` folder.
 
 QUELLO CHE SEGUE E' DA RIMAPPARE POI SULLE SEZIONI PRECEDENTI.
 
