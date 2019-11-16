@@ -18,7 +18,7 @@ Currently, SeMi is able to process only JSON files, because it adopts the JARQL 
 $ node preparation/taheriyan2016/source_json_generation.js task_one
 ```
 
-The output of this step is stored in the `sources/origina_json` folder.
+The output of this step is stored in the `sources/original_json` folder.
 
 ### Automatic Semantic Types
 Ground truth from the original data of Taheriyan can be exploited to automatically create an initial version of **semantic types**. To create such semantic types, you can run:
