@@ -44,7 +44,7 @@ $ node preparation/taheriyan2016/source_cleaning.js task_one
 
 The output of this step is stored in the `sources/update_json` folder.
 
-### Manual Semantic Types
+### Refined Semantic Types
 TODO
 
 ### Ground Truth Semantic Models in SeMi Format and RDF Generation
