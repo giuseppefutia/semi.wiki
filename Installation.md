@@ -23,7 +23,7 @@ To install all necessary packages, you can run:
 $ pip install -r requirements.txt
 ```
 
-## JARQL component
+## JARQL
 In order to use JARQL you need to create the JARQL jar file with the following command and move it in the root directory:
 
 ```bash
@@ -32,7 +32,7 @@ $ mvn package -Pexecutable
 $ mv target/jarql-1.0.1-SNAPSHOT.jar ../../jarql-1.0.1-SNAPSHOT.jar
 ```
 
-## RODI component
+## RODI
 To build the RODI benchmark and create a working .jar you can launch the following script:
 
 
