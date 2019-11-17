@@ -36,7 +36,7 @@ For instance, if an attribute of the source is called "artist" and we want to ge
 
 Other issues are related to the conversion step in JSON format. In particular, in case of the conversion from XML files, redundant fields are added in the JSON file.
 
-To address these issues, we perform some changes (by hand and by scripting) in order to prepare and clean data for SeMi ingestion and processing. To run the script, you can execute:
+To address these issues, we perform some changes in order to prepare and clean data for SeMi ingestion and processing. To run the script, you can execute:
 
 ```bash
 $ node preparation/taheriyan2016/source_cleaning.js task_one
@@ -44,7 +44,7 @@ $ node preparation/taheriyan2016/source_cleaning.js task_one
 
 The output of this step is stored in the `sources/update_json` folder.
 
-### Refined Semantic Types
+### Refined Semantic Types (by hand)
 TODO
 
 ### Ground Truth Semantic Models in SeMi Format and RDF Generation
