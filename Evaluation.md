@@ -62,7 +62,11 @@ To serialize the ground truth semantic models in the SeMi format, you can run th
 $ node preparation/taheriyan2016/semantic_modeling_gt.js task_one
 ```
 
-The JARQL version of the ground truth semantic models are available in the `semantic_models_gt/jarql` folder.
+The JARQL version of the ground truth semantic models is available in the `semantic_models_gt/jarql` folder.
+
+_Warning: the variable `?Object Work Type URI` in the `evaluation/taheriyan2016/task_one/semantic_models_gt/jarql/s02-dma.query` folder has to be update befor the generation of the RDF file._
+
+# TODO
 
 QUELLO CHE SEGUE E' DA RIMAPPARE POI SULLE SEZIONI PRECEDENTI.
 
