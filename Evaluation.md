@@ -64,7 +64,7 @@ $ node preparation/taheriyan2016/semantic_modeling_gt.js task_one
 
 The JARQL version of the ground truth semantic models is available in the `semantic_models_gt/jarql` folder.
 
-_Warning: the variable `?Object Work Type URI` in the `evaluation/taheriyan2016/task_one/semantic_models_gt/jarql/s02-dma.query` file has to be updated before the generation of the RDF file._
+**Warning**: _the variable_ `?Object Work Type URI` _in the_ `evaluation/taheriyan2016/.../semantic_models_gt/jarql/s02-dma.query` _file has to be updated before the generation of the RDF file._
 
 # TODO
 
