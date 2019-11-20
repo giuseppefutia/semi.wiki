@@ -45,7 +45,7 @@ $ node preparation/taheriyan2016/source_cleaning.js task_one
 The output of this step is stored in the `sources/update_json` folder.
 
 ### Refined Semantic Types (by hand)
-As reported in the [previous section](https://github.com/giuseppefutia/semi/wiki/Evaluation#source-generation-in-json-format), some special keywords have been introduced within semantic types to trigger some specific parsing operations. For instance, the keyword `value` among has been injected within the JSON file to enable the parsing of array of objects.
+As reported in the [previous section](https://github.com/giuseppefutia/semi/wiki/Evaluation#source-generation-in-json-format), some special keywords have been introduced within semantic types to trigger some specific parsing operations. For instance, the keyword `value` has been injected by Taheriyan within the JSON file to enable the parsing of array of objects.
 
 For this reason, [semantic types generated automatically](https://github.com/giuseppefutia/semi/wiki/Evaluation#automatic-semantic-types) require some minor manually updated.
 
