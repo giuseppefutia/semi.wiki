@@ -45,7 +45,11 @@ $ node preparation/taheriyan2016/source_cleaning.js task_one
 The output of this step is stored in the `sources/update_json` folder.
 
 ### Refined Semantic Types (by hand)
-As reported in the [previous section](https://github.com/giuseppefutia/semi/wiki/Evaluation#source-generation-in-json-format), some special keywords have been introduced within semantic types to trigger some specific parsing operations. For this reason, [semantic types generated automatically]() 
+As reported in the [previous section](https://github.com/giuseppefutia/semi/wiki/Evaluation#source-generation-in-json-format), some special keywords have been introduced within semantic types to trigger some specific parsing operations. For instance, the keyword `value` among has been injected within the JSON file to enable the parsing of array of objects.
+
+For this reason, [semantic types generated automatically](https://github.com/giuseppefutia/semi/wiki/Evaluation#automatic-semantic-types) require some minor manually updated.
+
+Manually updated semantic types are available in the `semantic_types/updated` folder.
 
 ### Ground Truth Semantic Models in SeMi Format and RDF Generation
 After the refinement of semantic types, it is possible to serialize the ground truth semantic models in the SeMi format (JARQL) and, from these models, generate the RDF files.
