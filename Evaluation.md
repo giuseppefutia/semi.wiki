@@ -79,6 +79,8 @@ To produce RDF data from [cleaned and enriched input sources](https://github.com
 $ node preparation/taheriyan2016/rdf_gt.js task_one
 ```
 
+The RDF output files of this process are available in the `semantic_models_gt/rdf` folder.
+
 ### Background KGs for model training
 TODO
 
