@@ -30,7 +30,7 @@ $ node preparation/taheriyan2016/semantic_typing_gt.js task_one
 The output of this step is stored in the `semantic_types/auto` folder.
 
 ### Source Cleaning and Enriching
-The semantic type extraction from ground truth data shows that some attributes or _columnNodes_, as defined by Taheriyan, are added to the semantic types to trigger some specific parsing operations. 
+The semantic type extraction from ground truth data shows that some attributes or _columnNodes_, as defined by Taheriyan, are added to the semantic types to trigger specific parsing operations. 
 
 For instance, if an attribute of the source is called "artist" and we want to generate a URI from this field, a new node called "artistURI" is added among the semantic type nodes. As consequence, to maintain the coherence between semantic types and source attributes, we need to enrich the source data with an attribute corresponding to the "artistURI" semantic type.
 
@@ -45,9 +45,9 @@ $ node preparation/taheriyan2016/source_cleaning.js task_one
 The output of this step is stored in the `sources/update_json` folder.
 
 ### Refined Semantic Types (by hand)
-As reported in the [previous section](https://github.com/giuseppefutia/semi/wiki/Evaluation#source-generation-in-json-format), some special keywords have been introduced within semantic types to trigger some specific parsing operations. For instance, the keyword `value` has been injected by Taheriyan within the JSON file to enable the parsing of array of objects.
+As reported in the [previous section](https://github.com/giuseppefutia/semi/wiki/Evaluation#source-generation-in-json-format), special keywords have been introduced within semantic types to trigger specific parsing operations. For instance, the keyword `value` has been injected by Taheriyan within the JSON file to enable the parsing of array of objects.
 
-For this reason, [semantic types generated automatically](https://github.com/giuseppefutia/semi/wiki/Evaluation#automatic-semantic-types) require some minor manually updated.
+For this reason, [semantic types generated automatically](https://github.com/giuseppefutia/semi/wiki/Evaluation#automatic-semantic-types) require minor updates.
 
 Manually updated semantic types are available in the `semantic_types/updated` folder.
 
@@ -69,6 +69,14 @@ $ node preparation/taheriyan2016/semantic_modeling_gt.js task_one
 The JARQL version of the ground truth semantic models is available in the `semantic_models_gt/jarql` folder.
 
 **Warning**: _the variable_ `?Object Work Type URI` _in the_ `evaluation/taheriyan2016/.../semantic_models_gt/jarql/s02-dma.query` _file has to be updated before the generation of the RDF file._
+
+To produce RDF data from [cleaned and enriched input sources](https://github.com/giuseppefutia/semi/wiki/Evaluation#source-cleaning-and-enriching) (see `sources/update_json` folder) through the ground truth semantic models, run the following command.
+
+```bash
+$ node preparation/taheriyan2016/rdf_gt.js task_one
+```
+
+### Background KGs for model training
 
 # TODO
 
