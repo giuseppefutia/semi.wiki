@@ -5,6 +5,9 @@ The experiment based on Taheriyan2016 research work is conducted starting from t
 * Original data: https://github.com/giuseppefutia/iswc-2016
 * Original source code: https://github.com/usc-isi-i2/Web-Karma/tree/master/karma-research/src/main/java/edu/isi/karma/research/modeling
 
+## Available Data
+TODO
+
 ## Data Preparation
 
 **WARNING**: _this step has been already performed, so all data is available in the repository._
@@ -77,6 +80,7 @@ $ node preparation/taheriyan2016/rdf_gt.js task_one
 ```
 
 ### Background KGs for model training
+TODO
 
 # TODO
 
