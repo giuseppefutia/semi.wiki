@@ -10,7 +10,7 @@ TODO
 
 ## Data Preparation
 
-**WARNING**: _this step has been already performed, so all data is available in the repository._
+**Warning**: _this step has been already performed, so all data is available in the repository._
 
 For the data preparation, you can follow instructions available below.
 
