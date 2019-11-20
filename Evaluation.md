@@ -45,7 +45,7 @@ $ node preparation/taheriyan2016/source_cleaning.js task_one
 The output of this step is stored in the `sources/update_json` folder.
 
 ### Refined Semantic Types (by hand)
-TODO
+As reported in the previous Section, 
 
 ### Ground Truth Semantic Models in SeMi Format and RDF Generation
 After the refinement of semantic types, it is possible to serialize the ground truth semantic models in the SeMi format (JARQL) and, from these models, generate the RDF files.
