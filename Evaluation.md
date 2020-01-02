@@ -48,8 +48,10 @@ Other issues are related to the conversion step in JSON format. In particular, i
 To address these issues, we perform some changes in order to prepare and clean data for SeMi ingestion and processing. To run the script, you can execute:
 
 ```bash
-$ node preparation/taheriyan2016/source_cleaning.js task_one
+$ node preparation/taheriyan2016/source_cleaning.js task_01
 ```
+
+**Warning**: the generated JSON file `s21-s-met.json` is broken, so it is removed from the evaluation. As a consequence, also the related semantic type file `s21-s-met_st.json` is removed too.
 
 The output of this step is stored in the `sources/update_json` folder.
 
