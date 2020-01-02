@@ -12,13 +12,16 @@ TODO
 
 **Warning**: _this step has been already performed, so all data is available in the repository._
 
-For the data preparation, you can follow instructions available below.
+For the data preparation, you can follow the instructions available below.
 
 ### Source Generation in JSON format
 Currently, SeMi is able to process only JSON files, because it adopts the JARQL engine for the serialization of the semantic model. For such reason, CSV and XML files included in Taheriyan data need to be converted in JSON format. To perform this operation you can run:
 
 ```bash
-$ node preparation/taheriyan2016/source_json_generation.js task_one
+$ node preparation/taheriyan2016/source_json_generation.js task_01
+$ node preparation/taheriyan2016/source_json_generation.js task_02
+$ node preparation/taheriyan2016/source_json_generation.js task_03
+$ node preparation/taheriyan2016/source_json_generation.js task_04
 ```
 
 The output of this step is stored in the `sources/original_json` folder.
@@ -27,7 +30,10 @@ The output of this step is stored in the `sources/original_json` folder.
 Ground truth from the original data of Taheriyan can be exploited to automatically create an initial version of **semantic types**. To create such semantic types, you can run:
 
 ```bash
-$ node preparation/taheriyan2016/semantic_typing_gt.js task_one
+$ node preparation/taheriyan2016/semantic_typing_gt.js task_01
+$ node preparation/taheriyan2016/semantic_typing_gt.js task_02
+$ node preparation/taheriyan2016/semantic_typing_gt.js task_03
+$ node preparation/taheriyan2016/semantic_typing_gt.js task_04
 ```
 
 The output of this step is stored in the `semantic_types/auto` folder.
