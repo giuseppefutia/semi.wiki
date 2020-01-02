@@ -51,7 +51,7 @@ To address these issues, we perform some changes in order to prepare and clean d
 $ node preparation/taheriyan2016/source_cleaning.js task_01
 ```
 
-**Warning**: the generated JSON file `s21-s-met.json` is broken, so it is removed from the evaluation. As a consequence, also the related semantic type file `s21-s-met_st.json` is removed too.
+**Warning**: the generated JSON file `s21-s-met.json` is broken, so it is removed from the evaluation. As a consequence, the related semantic type file `s21-s-met_st.json` is removed too.
 
 The output of this step is stored in the `sources/update_json` folder.
 
