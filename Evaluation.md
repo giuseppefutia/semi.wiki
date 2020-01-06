@@ -30,10 +30,10 @@ The output of this step is stored in the `sources/original_json` folder.
 Ground truth from the original data of Taheriyan can be exploited to automatically create an initial version of **semantic types**. To create such semantic types, you can run:
 
 ```bash
-$ node preparation/taheriyan2016/semantic_typing_gt.js task_01
-$ node preparation/taheriyan2016/semantic_typing_gt.js task_02
-$ node preparation/taheriyan2016/semantic_typing_gt.js task_03
-$ node preparation/taheriyan2016/semantic_typing_gt.js task_04
+$ node preparation/taheriyan2016/create_gt_st.js task_01
+$ node preparation/taheriyan2016/create_gt_st.js task_02
+$ node preparation/taheriyan2016/create_gt_st.js task_03
+$ node preparation/taheriyan2016/create_gt_st.js task_04
 ```
 
 The output of this step is stored in the `semantic_types/auto` folder.
