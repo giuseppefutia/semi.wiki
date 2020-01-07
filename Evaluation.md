@@ -18,10 +18,10 @@ For the data preparation, you can follow the instructions available below.
 Currently, SeMi is able to process only JSON files, because it adopts the JARQL engine for the serialization of the semantic model. For such reason, CSV and XML files included in Taheriyan data need to be converted in JSON format. To perform this operation you can run:
 
 ```bash
-$ node preparation/taheriyan2016/source_json_generation.js task_01
-$ node preparation/taheriyan2016/source_json_generation.js task_02
-$ node preparation/taheriyan2016/source_json_generation.js task_03
-$ node preparation/taheriyan2016/source_json_generation.js task_04
+$ node preparation/taheriyan2016/convert_source_in_json.js task_01
+$ node preparation/taheriyan2016/convert_source_in_json.js task_02
+$ node preparation/taheriyan2016/convert_source_in_json.js task_03
+$ node preparation/taheriyan2016/convert_source_in_json.js task_04
 ```
 
 The output of this step is stored in the `sources/original_json` folder.
