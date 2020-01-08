@@ -40,19 +40,19 @@ The output of this step is stored in the `semantic_types/auto` folder.
 
 ### Cleaning and Enriching
 
-### Analysis of Input Sources
+#### Input Sources Analysis
 The semantic type extraction from ground truth data shows that some attributes or _columnNodes_, as defined by Taheriyan, are added to the semantic types to trigger specific parsing operations. 
 
 For instance, if an attribute of the source is called "artist" and we want to generate a URI from this field, a new node called "artistURI" is added among the semantic type nodes. As a consequence, to maintain the coherence between semantic types and source attributes, we need to enrich the source data with an attribute corresponding to the "artistURI" semantic type.
 
 Other issues are related to the conversion step in JSON format. In particular, in the case of the conversion from XML files, redundant fields are added in the JSON file.
 
-### Analysis of Semantic Types
+#### Semantic Types Analysis
 As reported in the previous section, special keywords have been introduced within semantic types to trigger specific parsing operations. For instance, the keyword `value` has been injected by Taheriyan within the JSON file to enable the parsing of an array of objects.
 
 For this reason, [semantic types generated automatically](https://github.com/giuseppefutia/semi/wiki/Evaluation#automatic-semantic-types) require minor updates.
 
-### Scripts Running
+#### Scripts Running
 To address both these issues, we perform some changes in order to prepare and clean data for SeMi ingestion and processing. To run the script, you can execute:
 
 ```bash
