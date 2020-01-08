@@ -38,29 +38,36 @@ $ node preparation/taheriyan2016/create_gt_st.js task_04
 
 The output of this step is stored in the `semantic_types/auto` folder.
 
-### Source Cleaning and Enriching
+### Cleaning and Enriching
+
+### Analysis of Input Sources
 The semantic type extraction from ground truth data shows that some attributes or _columnNodes_, as defined by Taheriyan, are added to the semantic types to trigger specific parsing operations. 
 
-For instance, if an attribute of the source is called "artist" and we want to generate a URI from this field, a new node called "artistURI" is added among the semantic type nodes. As consequence, to maintain the coherence between semantic types and source attributes, we need to enrich the source data with an attribute corresponding to the "artistURI" semantic type.
+For instance, if an attribute of the source is called "artist" and we want to generate a URI from this field, a new node called "artistURI" is added among the semantic type nodes. As a consequence, to maintain the coherence between semantic types and source attributes, we need to enrich the source data with an attribute corresponding to the "artistURI" semantic type.
 
-Other issues are related to the conversion step in JSON format. In particular, in case of the conversion from XML files, redundant fields are added in the JSON file.
+Other issues are related to the conversion step in JSON format. In particular, in the case of the conversion from XML files, redundant fields are added in the JSON file.
 
-To address these issues, we perform some changes in order to prepare and clean data for SeMi ingestion and processing. To run the script, you can execute:
-
-```bash
-$ node preparation/taheriyan2016/source_cleaning.js task_01
-```
-
-**Warning**: the generated JSON file `s21-s-met.json` is broken, so it is removed from the evaluation. As a consequence, the related semantic type file `s21-s-met_st.json` is removed too.
-
-The output of this step is stored in the `sources/update_json` folder.
-
-### Refined Semantic Types (by hand)
-As reported in the [previous section](https://github.com/giuseppefutia/semi/wiki/Evaluation#source-generation-in-json-format), special keywords have been introduced within semantic types to trigger specific parsing operations. For instance, the keyword `value` has been injected by Taheriyan within the JSON file to enable the parsing of array of objects.
+### Analysis of Semantic Types
+As reported in the previous section, special keywords have been introduced within semantic types to trigger specific parsing operations. For instance, the keyword `value` has been injected by Taheriyan within the JSON file to enable the parsing of an array of objects.
 
 For this reason, [semantic types generated automatically](https://github.com/giuseppefutia/semi/wiki/Evaluation#automatic-semantic-types) require minor updates.
 
-Manually updated semantic types are available in the `semantic_types/updated` folder.
+### Scripts Running
+To address both these issues, we perform some changes in order to prepare and clean data for SeMi ingestion and processing. To run the script, you can execute:
+
+```bash
+$ node preparation/taheriyan2016/clean.js task_01
+$ node preparation/taheriyan2016/clean.js task_02
+$ node preparation/taheriyan2016/clean.js task_03
+$ node preparation/taheriyan2016/clean.js task_04
+```
+
+Updated sources are available in the `sources/update_json` folder.
+Updated semantic types are available in the `semantic_types/updated` folder.
+
+**Warning**: the generated JSON file `s21-s-met.json` is broken, so it is removed from the evaluation. As a consequence, the related semantic type file `s21-s-met_st.json` is removed too.
+
+QUEL CHE SEGUE E' DA MIGLIORARE
 
 ### Ground Truth Semantic Models in SeMi Format and RDF Generation
 After the refinement of semantic types, it is possible to serialize the ground truth semantic models in the SeMi format (JARQL) and, from these models, generate the RDF files.
