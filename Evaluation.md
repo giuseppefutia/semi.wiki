@@ -67,24 +67,29 @@ Updated semantic types are available in the `semantic_types/updated` folder.
 
 **Warning**: the generated JSON file `s21-s-met.json` is broken, so it is removed from the evaluation. As a consequence, the related semantic type file `s21-s-met_st.json` is removed too.
 
-QUEL CHE SEGUE E' DA MIGLIORARE
-
-### Ground Truth Semantic Models in SeMi Format and RDF Generation
-After the refinement of semantic types, it is possible to serialize the ground truth semantic models in the SeMi format (JARQL) and, from these models, generate the RDF files.
+### Ground Truth Semantic Models
+After the cleaning stage, it is possible to serialize the ground truth semantic models in the SeMi format (JARQL) and, from these models, generate the RDF files.
 
 This step has a twofold contribution:
 1. enabling the comparison of the semantic models created automatically by SeMi against the ground truth semantic models; 
 2. creating the KGs to train and validate the deep learning model adopted for the link prediction.
 
-The use of semantic types refined by hand is a necessary step for the correct binding of the JARQL variables to the data attributes. It is an irrelevant aspect to enable the comparison of semantic models, but it is crucial to generate KGs.  
+#### Ground Truth Serialization into SeMi format (JARQL).
 
-To serialize the ground truth semantic models in the SeMi format, you can run the following command:
+To serialize the ground truth semantic models in the SeMi format (JARQL), you can run the following command:
 
 ```bash
-$ node preparation/taheriyan2016/semantic_modeling_gt.js task_one
+$ node preparation/taheriyan2016/create_gt_sm.js task_01
+$ node preparation/taheriyan2016/create_gt_sm.js task_02
+$ node preparation/taheriyan2016/create_gt_sm.js task_03
+$ node preparation/taheriyan2016/create_gt_sm.js task_04
 ```
 
 The JARQL version of the ground truth semantic models is available in the `semantic_models_gt/jarql` folder.
+
+DA PULIRE DA QUI IN AVANTI
+
+#### RDF Generation
 
 **Warning**: _the variable_ `?Object Work Type URI` _in the_ `evaluation/taheriyan2016/.../semantic_models_gt/jarql/s02-dma.query` _file has to be updated before the generation of the RDF file._
 
