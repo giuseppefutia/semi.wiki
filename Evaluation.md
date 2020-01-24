@@ -85,7 +85,13 @@ $ node preparation/taheriyan2016/create_gt_sm.js task_03
 $ node preparation/taheriyan2016/create_gt_sm.js task_04
 ```
 
-The JARQL version of the ground truth semantic models is available in the `semantic_models_gt/jarql` folder.
+The JARQL version of the ground truth semantic models is available in the `semantic_models_gt/jarql` folder. This representation is directly exploited for the evaluation. Furthermore, the JARQL representation of semantic types is stored in the `semantic_models_gt/jarql_st`. These semantic types will be integrated in the background knowledge for training purposes.
+
+### Background Knowledge
+In order to train the link prediction model, we have to produce the background knowledge. For `task_01`, `task_02`, and `task_03` we adopted the leave-one-out setting. It means that, given a target source for the semantic, the background   
+
+
+
 
 DA PULIRE DA QUI IN AVANTI
 
