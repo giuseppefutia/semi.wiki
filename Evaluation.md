@@ -85,13 +85,56 @@ $ node preparation/taheriyan2016/create_gt_sm.js task_03
 $ node preparation/taheriyan2016/create_gt_sm.js task_04
 ```
 
-The JARQL version of the ground truth semantic models is available in the `semantic_models_gt/jarql` folder. This representation is directly exploited for the evaluation. Furthermore, the JARQL representation of semantic types is stored in the `semantic_models_gt/jarql_st`. These semantic types will be integrated in the background knowledge for training purposes.
+The JARQL version of the ground truth semantic models is available in the `semantic_models_gt/jarql` folder. This representation is directly exploited for the evaluation. 
+
+You need to also create a JARQL serialization of the semantic types:
+
+```bash
+$ node preparation/taheriyan2016/create_gt_st.js task_01
+$ node preparation/taheriyan2016/create_gt_st.js task_02
+$ node preparation/taheriyan2016/create_gt_st.js task_03
+$ node preparation/taheriyan2016/create_gt_st.js task_04
+```
+
+The JARQL representation of semantic types is stored in the `semantic_models_gt/jarql_st`. These semantic types will be integrated in the background knowledge for training purposes.
 
 ### Background Knowledge
-In order to train the link prediction model, we have to produce the background knowledge. For `task_01`, `task_02`, and `task_03` we adopted the leave-one-out setting. It means that, given a target source for the semantic, the background   
+In order to train the link prediction model, we have to produce the background knowledge. For `task_01`, `task_02`, and `task_03` we adopted the leave-one-out setting. It means that, given a target source for the semantic, the background is built on the other sources included in the dataset. As mentioned before, in the background knowledge related to the target source are included also the target semantic types.
 
+#### RDF Generation
+**Warning**: _the variable_ `?Object Work Type URI` _in the_ `evaluation/taheriyan2016/.../semantic_models_gt/jarql/s02-dma.query` _file has to be updated before the generation of the RDF file._
 
+To produce RDF data from through the ground truth semantic models, run the following commands:
 
+```bash
+$ node preparation/taheriyan2016/create_gt_rdf.js task_01
+$ node preparation/taheriyan2016/create_gt_rdf.js task_02
+$ node preparation/taheriyan2016/create_gt_rdf.js task_04
+```
+
+The RDF output files built using JARQL serialization of semantic models are available in the `semantic_models_gt/rdf` folder. The RDF files created from the JARQL serialization of the semantic types are available in the `semantic_models_gt/rdf_st` folder.
+
+### Background knowledge for the leave-one-out setting
+In order to create the background knowledge in the case of leave-one-out setting, you can run the following command:
+
+```bash
+$ node preparation/taheriyan2016/create_gt_background.js task_01
+$ node preparation/taheriyan2016/create_gt_background.js task_02
+$ node preparation/taheriyan2016/create_gt_background.js task_04
+```
+
+### Split background knowledge for building training, test, and validation sets
+To split the background knowledge in training, test, and validation sets you can run the following commands:
+
+```bash
+$ python preparation/taheriyan2016/split_gt_background.py task_01
+$ python preparation/taheriyan2016/split_gt_background.py task_02
+$ python preparation/taheriyan2016/split_gt_background.py task_04
+```
+
+##
+
+##
 
 DA PULIRE DA QUI IN AVANTI
 
