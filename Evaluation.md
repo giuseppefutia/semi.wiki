@@ -91,8 +91,6 @@ The JARQL version of the ground truth semantic models is available in the `seman
 In order to train the link prediction model, we have to produce the background knowledge. For `task_01`, `task_02`, and `task_03` we adopted the leave-one-out setting. It means that, given a target source for the semantic, the background is built on the other sources included in the dataset. As mentioned before, in the background knowledge related to the target source are included also the target semantic types.
 
 #### RDF Generation
-**Warning**: _the variable_ `?Object Work Type URI` _in the_ `evaluation/taheriyan2016/.../semantic_models_gt/jarql/s02-dma.query` _file has to be updated before the generation of the RDF file._
-
 To produce RDF data from through the ground truth semantic models, run the following commands:
 
 ```bash
