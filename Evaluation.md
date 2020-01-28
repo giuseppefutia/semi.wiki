@@ -52,7 +52,7 @@ As reported in the previous section, special keywords have been introduced withi
 
 For this reason, [semantic types generated automatically](https://github.com/giuseppefutia/semi/wiki/Evaluation#automatic-semantic-types) require minor updates.
 
-#### Scripts Running
+#### Scripts for Cleaning
 To address both these issues, we perform some changes in order to prepare and clean data for SeMi ingestion and processing. To run the script, you can execute:
 
 ```bash
