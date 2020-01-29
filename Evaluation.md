@@ -24,7 +24,7 @@ $ node preparation/taheriyan2016/convert_source_in_json.js task_03
 $ node preparation/taheriyan2016/convert_source_in_json.js task_04
 ```
 
-The output of this step is stored in the `sources/original_json` folder.
+The output of this step is stored in the `data/taheriyan2016/{task}/sources/original_json` folder.
 
 ### Automatic Semantic Types
 Ground truth from the original data of Taheriyan can be exploited to automatically create an initial version of **semantic types**. To create such semantic types, you can run:
@@ -62,13 +62,32 @@ $ node preparation/taheriyan2016/clean.js task_03
 $ node preparation/taheriyan2016/clean.js task_04
 ```
 
-Updated sources are available in the `sources/update_json` folder.
-Updated semantic types are available in the `semantic_types/updated` folder.
+Updated sources are available in the `data/taheriyan2016/{task}/sources/update_json` folder.
+Updated semantic types are available in the `data/taheriyan2016/{task}/semantic_types/updated` folder.
 
 **Warning**: the generated JSON file `s21-s-met.json` is broken, so it is removed from the evaluation. As a consequence, the related semantic type file `s21-s-met_st.json` is removed too.
 
+### SeMi Semantic Models (Initial)
+After the data cleaning step, it is possible to create the initial semantic models using SeMi. This task is based on the generation of a [multi-edge and weighted graph](https://github.com/giuseppefutia/semi#multi-edge-and-weighted-graph) based on the ontology structure. A [steiner detection algorithm](https://github.com/giuseppefutia/semi#steiner-tree) is performed on this graph in order to create the initial semantic model. You can run the following scripts:
+
+```bash
+$ node preparation/taheriyan2016/create_semi_sm.js task_01
+$ node preparation/taheriyan2016/create_semi_sm.js task_02
+$ node preparation/taheriyan2016/create_semi_sm.js task_03
+$ node preparation/taheriyan2016/create_semi_sm.js task_04
+```
+
+This graph is serialized in three different ways:
+* .json
+* .dot
+* .jarql
+
+Details of these serializations can be explored in the examples available [here](https://github.com/giuseppefutia/semi#steiner-tree).
+
+The output of this folder are available in the `data/taheriyan2016/{task}/semantic_models/` folder and in the `evaluation/taheriyan2016/{task}/semantic_models_steiner/` folder.
+
 ### Ground Truth Semantic Models
-After the cleaning stage, it is possible to serialize the ground truth semantic models in the SeMi format (JARQL) and, from these models, generate the RDF files.
+Now it is possible to serialize the ground truth semantic models in the SeMi format (JARQL) and, from these models, generate the RDF files.
 
 This step has a twofold contribution:
 1. enabling the comparison of the semantic models created automatically by SeMi against the ground truth semantic models; 
@@ -85,7 +104,7 @@ $ node preparation/taheriyan2016/create_gt_sm.js task_03
 $ node preparation/taheriyan2016/create_gt_sm.js task_04
 ```
 
-The JARQL version of the ground truth semantic models is available in the `semantic_models_gt/jarql` folder. This representation is directly exploited for the evaluation. You will also create a JARQL serialization of the semantic types. The JARQL representation of semantic types is stored in the `semantic_models_gt/jarql_st`. These semantic types will be integrated in the background knowledge for training purposes.
+The JARQL version of the ground truth semantic models is available in the `evaluation/taheriyan2016/{task}/semantic_models_gt/jarql` folder. This representation is directly exploited for the evaluation. You will also create a JARQL serialization of the semantic types. The JARQL representation of semantic types is stored in the `evaluation/taheriyan2016/{task}/semantic_models_gt/jarql_st`. These semantic types will be integrated in the background knowledge for training purposes.
 
 ### Background Knowledge
 In order to train the link prediction model, we have to produce the background knowledge. For `task_01`, `task_03`, and `task_04` we adopted the leave-one-out setting. It means that, given a target source for the semantic, the background is built on the other sources included in the dataset. As mentioned before, in the background knowledge related to the target source are included also the target semantic types.
@@ -99,7 +118,7 @@ $ node preparation/taheriyan2016/create_gt_rdf.js task_03
 $ node preparation/taheriyan2016/create_gt_rdf.js task_04
 ```
 
-The RDF output files built using JARQL serialization of semantic models are available in the `semantic_models_gt/rdf` folder. The RDF files created from the JARQL serialization of the semantic types are available in the `semantic_models_gt/rdf_st` folder.
+The RDF output files built using JARQL serialization of semantic models are available in the `evaluation/taheriyan2016/{task}/semantic_models_gt/rdf` folder. The RDF files created from the JARQL serialization of the semantic types are available in the `evaluation/taheriyan2016/{task}/semantic_models_gt/rdf_st` folder.
 
 ### Background knowledge for the leave-one-out setting
 In order to create the background knowledge in the case of leave-one-out setting, you can run the following command:
