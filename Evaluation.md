@@ -36,7 +36,7 @@ $ node preparation/taheriyan2016/create_gt_st.js task_03
 $ node preparation/taheriyan2016/create_gt_st.js task_04
 ```
 
-The output of this step is stored in the `semantic_types/auto` folder.
+The output of this step is stored in the `data/taheriyan2016/{task}/semantic_types/auto` folder.
 
 ### Cleaning and Enriching
 
@@ -145,7 +145,17 @@ $ python preparation/taheriyan2016/split_gt_background.py task_04
 DA PULIRE DA QUI IN AVANTI
 
 ```bash
-$ python src/link_prediction/link_predict.py --directory data/taheriyan2016/task_04/learning_datasets/alaskaslist/  --train data/taheriyan2016/task_04/learning_datasets/alaskaslist/train.nt --valid data/taheriyan2016/task_04/learning_datasets/alaskaslist/valid.nt --test data/taheriyan2016/task_04/learning_datasets/alaskaslist/test.nt --score alaskalist --parser TAH --gpu 0 --graph-batch-size 1000 --n-hidden 100 --graph-split-size 1
+$ python src/link_prediction/link_predict.py \
+--directory data/taheriyan2016/task_04/learning_datasets/alaskaslist/ \
+--train data/taheriyan2016/task_04/learning_datasets/alaskaslist/train.nt \
+--valid data/taheriyan2016/task_04/learning_datasets/alaskaslist/valid.nt \
+--test data/taheriyan2016/task_04/learning_datasets/alaskaslist/test.nt \
+--score alaskalist \
+--parser TAH \
+--gpu 0 \
+--graph-batch-size 1000 \
+--n-hidden 100 \
+--graph-split-size 1
 ```
 
 #### RDF Generation
