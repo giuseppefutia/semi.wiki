@@ -10,7 +10,7 @@ TODO
 
 ## Data Preparation
 
-**Warning**: _this step has been already performed, so all data is available in the repository._
+> **WARNING**: _this step has been already performed, so all data is available in the repository._
 
 For the data preparation, you can follow the instructions available below.
 
@@ -65,7 +65,7 @@ $ node preparation/taheriyan2016/clean.js task_04
 Updated sources are available in the `data/taheriyan2016/{task}/sources/update_json` folder.
 Updated semantic types are available in the `data/taheriyan2016/{task}/semantic_types/updated` folder.
 
-**Warning**: the generated JSON file `s21-s-met.json` is broken, so it is removed from the evaluation. As a consequence, the related semantic type file `s21-s-met_st.json` is removed too.
+> **WARNING**: the generated JSON file `s21-s-met.json` is broken, so it is removed from the evaluation. As a consequence, the related semantic type file `s21-s-met_st.json` is removed too.
 
 ### SeMi Semantic Models (Initial)
 After the data cleaning step, it is possible to create the initial semantic models using SeMi. This task is based on the generation of a [multi-edge and weighted graph](https://github.com/giuseppefutia/semi#multi-edge-and-weighted-graph) based on the ontology structure. A [steiner detection algorithm](https://github.com/giuseppefutia/semi#steiner-tree) is performed on this graph in order to create the initial semantic model. You can run the following scripts:
@@ -107,7 +107,10 @@ $ node preparation/taheriyan2016/create_gt_sm.js task_04
 The JARQL version of the ground truth semantic models is available in the `evaluation/taheriyan2016/{task}/semantic_models_gt/jarql` folder. This representation is directly exploited for the evaluation. You will also create a JARQL serialization of the semantic types. The JARQL representation of semantic types is stored in the `evaluation/taheriyan2016/{task}/semantic_models_gt/jarql_st`. These semantic types will be integrated in the background knowledge for training purposes.
 
 ### Background Knowledge
-> **WARNING**: The current implementation of JARQL has problems with [nested arrays](https://github.com/giuseppefutia/jarql#current-limitations). For this reason, we need to apply some manual changes to the `s19-s-indianapolis-artworks.query` in `task_03` in order to create the background knowledge. These changes are available in the following commit: https://github.com/giuseppefutia/semi/commit/e0c1def0e5c465d1399f7be21d9609d5d058f915?diff=unified.
+> **WARNING**: The current implementation of JARQL has problems with [nested arrays](https://github.com/giuseppefutia/jarql#current-limitations). For this reason, we need to apply some manual fixes to the `s19-s-indianapolis-artworks.query` in `task_03` in order to create the background knowledge. These fixes are available in the following commit: https://github.com/giuseppefutia/semi/commit/e0c1def0e5c465d1399f7be21d9609d5d058f915?diff=unified.
+This fixes will not impact the evaluation, but only the quality of the background knowledge used for training.
+
+> **WARNING**: We encountered issues in the generation of the background knowledge due to the URI generation (binding process) within the file `s08-s-17-edited`. Therefore, we apply some fixes available in the following commit: https://github.com/giuseppefutia/semi/commit/e3da5896d0f2f9bd5a8a384fd2e97db4bc9cc235.  
 
 In order to train the link prediction model, we have to produce the background knowledge. For `task_01`, `task_03`, and `task_04` we adopted the leave-one-out setting. It means that, given a target source for the semantic, the background is built on the other sources included in the dataset. As mentioned before, in the background knowledge related to the target source are included also the target semantic types.
 
