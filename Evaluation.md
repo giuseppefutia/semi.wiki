@@ -107,6 +107,8 @@ $ node preparation/taheriyan2016/create_gt_sm.js task_04
 The JARQL version of the ground truth semantic models is available in the `evaluation/taheriyan2016/{task}/semantic_models_gt/jarql` folder. This representation is directly exploited for the evaluation. You will also create a JARQL serialization of the semantic types. The JARQL representation of semantic types is stored in the `evaluation/taheriyan2016/{task}/semantic_models_gt/jarql_st`. These semantic types will be integrated in the background knowledge for training purposes.
 
 ### Background Knowledge
+** WARNING **: The current implementation of JARQL has problems with [nested arrays](https://github.com/giuseppefutia/jarql#current-limitations). For this reason, we need to apply some manual changes to the `s19-s-indianapolis-artworks.query` in `task_03` in order to create the background knowledge. These changes are available in this commit: https://github.com/giuseppefutia/semi/commit/e0c1def0e5c465d1399f7be21d9609d5d058f915?diff=unified.
+
 In order to train the link prediction model, we have to produce the background knowledge. For `task_01`, `task_03`, and `task_04` we adopted the leave-one-out setting. It means that, given a target source for the semantic, the background is built on the other sources included in the dataset. As mentioned before, in the background knowledge related to the target source are included also the target semantic types.
 
 #### RDF Generation
