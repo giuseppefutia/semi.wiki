@@ -160,7 +160,9 @@ $ python src/link_prediction/link_predict.py \
 --gpu 0 \
 --graph-batch-size 1000 \
 --n-hidden 100 \
---graph-split-size 1
+--graph-split-size 1 \
+--evaluate-every 10 \
+--n-epochs 20
 ```
 
 #### RDF Generation
