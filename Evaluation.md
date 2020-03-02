@@ -67,6 +67,8 @@ Updated semantic types are available in the `data/taheriyan2016/{task}/semantic_
 
 > **WARNING**: the generated JSON file `s21-s-met.json` is broken, so it is removed from the evaluation. As a consequence, the related semantic type file `s21-s-met_st.json` is removed too.
 
+> **WARNING**: the generate input JSON file `data/taheriyan2016/task_04/sources/updated_json/tennesseegunexchange.json` has been updated due to bug in the generation of refined semantic model. The change is available in the following commit: https://github.com/giuseppefutia/semi/commit/70441d4e29086c62f8307f0064908a5c15ab41b5.
+
 ### SeMi Semantic Models (Initial)
 After the data cleaning step, it is possible to create the initial semantic models using SeMi. This task is based on the generation of a [multi-edge and weighted graph](https://github.com/giuseppefutia/semi#multi-edge-and-weighted-graph) based on the ontology structure. A [steiner detection algorithm](https://github.com/giuseppefutia/semi#steiner-tree) is performed on this graph in order to create the initial semantic model. You can run the following scripts:
 
