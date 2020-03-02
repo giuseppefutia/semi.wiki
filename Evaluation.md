@@ -6,7 +6,7 @@ The experiment based on Taheriyan2016 research work is conducted starting from t
 * Original source code: https://github.com/usc-isi-i2/Web-Karma/tree/master/karma-research/src/main/java/edu/isi/karma/research/modeling
 
 ## Available Data
-TODO
+Each experiment task is fed by a specific data set.
 
 ## Data Preparation
 
