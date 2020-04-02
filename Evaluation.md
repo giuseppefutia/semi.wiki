@@ -5,7 +5,7 @@ The results presented in the manuscript submitted to the Software X Journal (cur
 
 Evaluation data are currently available in the Semi [repository](https://github.com/giuseppefutia/semi), however you can run the scripts reported in section entitled "[Data Preparation](https://github.com/giuseppefutia/semi/wiki/Evaluation#data-preparation)", in order to create all the data from scratch.
 
-Let's see in details which data are involved in the semantic models generation performed with SeMi. The starting (directory)[https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04] is `semi/data/taheriyan/task_04/`. This directory comprises the following folders (in alphabetical order):
+Let's see in details which data are involved in the semantic models generation performed with SeMi. The starting [directory](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04) is `semi/data/taheriyan/task_04/`. This directory comprises the following folders (in alphabetical order):
 * [background](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/background): it stores the background linked data related to each target source; 
 * [learning_datasets](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/learning_datasets): it stores the splitted version of background linked data (training, validation, and test data set) and includes the output of the best model resulting the training process:
     * entity embeddings;
