@@ -17,7 +17,7 @@ Let's see in details which data are involved in the semantic models generation p
 * [semantic_types](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/semantic_types): it includes the semantic types, already available for the experiment;
 * [sources](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/sources): it includes the target sources.
 
-## Data Preparation
+## Data Preparation (Taheryan 2016 Datasets)
 
 > **WARNING**: _this step has been already performed, so all data is available in the repository._
 
