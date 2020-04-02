@@ -14,7 +14,7 @@ Let's see in details which data are involved in the semantic models generation p
 * [ontology](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/ontology): it stores the ontology and a list of the related classes;
 * [refined_semantic_models](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/refined_semantic_models): it includes the semantic models obtained exploiting embeddings produced by the training process;
 * [semantic_models](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/semantic_models): it includes the plausible and the initial semantic models obtained before the the training process;
-* [semantic_types](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/semantic_types): it includes tha already available semantic types;
+* [semantic_types](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/semantic_types): it includes the semantic types, already available for the experiment;
 * [sources](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/sources): it includes the target sources.
 
 ## Data Preparation
