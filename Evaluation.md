@@ -1,12 +1,21 @@
-# Taheriyan2016
+This page reports all details to perform the experiments, in order to evaluate SeMi against different approaches for the semantic model generation.
 
-The experiment based on Taheriyan2016 research work is conducted starting from the following material:
-* Original paper: http://usc-isi-i2.github.io/papers/taheriyan16-iswc.pdf
-* Original data: https://github.com/giuseppefutia/iswc-2016
-* Original source code: https://github.com/usc-isi-i2/Web-Karma/tree/master/karma-research/src/main/java/edu/isi/karma/research/modeling
+# Software X
+The results presented in the manuscript submitted to the Software X Journal (currently "Under Review") are obtained performing the experiment described in this section.
 
-## Available Data
-Each experiment task is fed by a specific data set.
+Evaluation data are currently available in the Semi [https://github.com/giuseppefutia/semi](repository), however you can run the scripts reported in section entitled "[https://github.com/giuseppefutia/semi/wiki/Evaluation#data-preparation](Data Preparation)", in order to create all the data from scratch.
+
+Let's see in details which data are involved in the semantic models generation performed with SeMi. The starting (https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04)[directory] is `semi/data/taheriyan/task_04/`. This directory comprises the following folders (in alphabetical order):
+* [background](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/background): it stores the background linked data related to each target source; 
+* [learning_datasets](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/learning_datasets): it stores the splitted version of background linked data (training, validation, and test data set) and includes the output of the best model resulting the training process:
+    * entity embeddings;
+    * object property embeddings;
+    * scores of the reconstructed facts included in the test dataset; 
+* [ontology](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/ontology): it stores the ontology and a list of the related classes;
+* [refined_semantic_models](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/refined_semantic_models): it includes the semantic models obtained exploiting embeddings produced by the training process;
+* [semantic_models](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/semantic_models): it includes the plausible and the initial semantic models obtained before the the training process;
+* [semantic_types](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/semantic_types): it includes tha already available semantic types;
+* [sources](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/sources): it includes the input sources.
 
 ## Data Preparation
 
