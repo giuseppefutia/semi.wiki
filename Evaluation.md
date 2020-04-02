@@ -1,7 +1,7 @@
 This page reports all details to perform the experiments, in order to evaluate SeMi against different approaches for the semantic model generation.
 
 # Software X
-The results presented in the manuscript submitted to the Software X Journal (currently "Under Review") are obtained performing the experiment described in this section.
+The results presented in the manuscript submitted to the [Software X Journal](https://www.journals.elsevier.com/softwarex) (currently "Under Review") are obtained performing the experiment described in this section.
 
 Evaluation data are currently available in the Semi [repository](https://github.com/giuseppefutia/semi), however you can run the scripts reported in section entitled "[Data Preparation](https://github.com/giuseppefutia/semi/wiki/Evaluation#data-preparation)", in order to create all the data from scratch.
 
