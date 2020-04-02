@@ -3,7 +3,7 @@ This page reports all details to perform the experiments, in order to evaluate S
 # Software X
 The results presented in the manuscript submitted to the [Software X Journal](https://www.journals.elsevier.com/softwarex) (currently "Under Review") are obtained performing the experiment described in this section.
 
-Evaluation data are currently available in the Semi [repository](https://github.com/giuseppefutia/semi), however you can run the scripts reported in section entitled "[Data Preparation](https://github.com/giuseppefutia/semi/wiki/Evaluation#data-preparation)", in order to create all the data from scratch.
+Evaluation data are currently available in the Semi [repository](https://github.com/giuseppefutia/semi), however you can run the scripts reported in section entitled "[Data Preparation](https://github.com/giuseppefutia/semi/wiki/Evaluation#data-preparation-taheryan-2016-datasets)", in order to create all the data from scratch.
 
 Let's see in details which data are involved in the semantic models generation performed with SeMi. The starting [directory](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04) is `semi/data/taheriyan/task_04/`. This directory comprises the following folders (in alphabetical order):
 * [background](https://github.com/giuseppefutia/semi/tree/master/data/taheriyan2016/task_04/background): it stores the background linked data related to each target source; 
