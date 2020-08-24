@@ -13,7 +13,7 @@ $ npm install
 To install the Python component, you can run the following script to create and activate a conda virtual environment and install pip:
 
 ```bash
-$ conda create -n semi python=3.6
+$ conda create -n semi python=3.7
 $ conda activate semi
 ```
 
